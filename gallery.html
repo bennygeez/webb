@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Haven Bookstore - Gallery</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Book Haven Logo" style="width: 150px; height: 50px;">
+        <h1>Book Haven Bookstore</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="community.html">Community Corner</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <h2>Our Collection</h2>
+        <button type="button" id="view-cart-btn">View Cart</button>
+        <button type="button" id="clear-cart-btn">Clear Cart</button>
+        <button type="button" id="process-order-btn">Process Order</button>
+
+        <table border="1" cellpadding="10">
+            <tr>
+                <td>
+                    <img src="images/brie-mine.svg" alt="Brie Mine 4Ever" style="width: 150px; height: 150px;"><br>
+                    <strong>Brie Mine 4Ever</strong><br>
+                    <p>A book for cheese lovers.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Brie Mine 4Ever">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="images/glory-riders.svg" alt="Glory Riders" style="width: 150px; height: 150px;"><br>
+                    <strong>Glory Riders</strong><br>
+                    <p>A thrilling book about bikers.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Glory Riders">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="images/sorcerer.svg" alt="Sorcerer's Chronicles" style="width: 150px; height: 150px;"><br>
+                    <strong>Sorcerer's Chronicles</strong><br>
+                    <p>An epic fantasy adventure.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Sorcerer's Chronicles">Add to Cart</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="images/ball-mag.svg" alt="Ball Magazine" style="width: 150px; height: 150px;"><br>
+                    <strong>Ball Magazine</strong><br>
+                    <p>Everything about pickleball.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Ball Magazine">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="images/travel-mag.svg" alt="Travel Magazine" style="width: 150px; height: 150px;"><br>
+                    <strong>Travel Magazine</strong><br>
+                    <p>For the wanderlust in you.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Travel Magazine">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="images/eat-mag.svg" alt="Eat. Magazine" style="width: 150px; height: 150px;"><br>
+                    <strong>Eat. Magazine</strong><br>
+                    <p>A magazine for foodies.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Eat. Magazine">Add to Cart</button>
+                </td>
+            </tr>
+            <tr>
+                <td>
+                    <img src="images/tote-bag.svg" alt="Canvas Tote" style="width: 150px; height: 150px;"><br>
+                    <strong>Canvas Tote</strong><br>
+                    <p>All I Do Is Read Read Read.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Canvas Tote">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="images/notebook.svg" alt="Book Haven Notebook" style="width: 150px; height: 150px;"><br>
+                    <strong>Book Haven Notebook</strong><br>
+                    <p>Perfect for journaling.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Book Haven Notebook">Add to Cart</button>
+                </td>
+                <td>
+                    <img src="images/stickers.svg" alt="Sticker Pack" style="width: 150px; height: 150px;"><br>
+                    <strong>Sticker Pack</strong><br>
+                    <p>Promote your love of reading.</p>
+                    <button type="button" class="add-to-cart-btn" data-name="Sticker Pack">Add to Cart</button>
+                </td>
+            </tr>
+        </table>
+    </main>
+
+    <!-- Cart Modal -->
+    <div id="cart-modal">
+        <div class="modal-content">
+            <button id="close-cart-btn">X</button>
+            <h3>Your Shopping Cart</h3>
+            <ul id="cart-items-list"></ul>
+            <p id="empty-cart-msg" style="display:none; color:#777;">Your cart is empty.</p>
+            <div style="border-top:1px solid #eee; padding-top:15px; text-align:right;">
+                <button type="button" id="modal-clear-btn">Clear Cart</button>
+                <button type="button" id="modal-process-btn">Process Order</button>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <section>
+            <h4>Stay Connected</h4>
+            <p>Subscribe to our newsletter for updates:</p>
+            <form class="subscribe-form">
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="subscribe-btn">Subscribe</button>
+            </form>
+        </section>
+        <section>
+            <p>Follow us on: Facebook | Instagram | Twitter</p>
+        </section>
+        <nav>
+            <a href="index.html">Home</a> | <a href="gallery.html">Gallery</a> | <a href="about.html">About Us</a> | <a href="community.html">Community</a>
+        </nav>
+        <p>&copy; 2024 Book Haven Bookstore</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Haven Bookstore - About Us</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <img src="images/logo.svg" alt="Book Haven Logo" style="width: 150px; height: 50px;">
+        <h1>Book Haven Bookstore</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="community.html">Community Corner</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section>
+            <h2>About Us</h2>
+            <p>Our central goal is to amplify visibility for local authors, cultivate a vibrant literary community, and simplify the process of book inquiries.</p>
+
+            <h3>Hours of Operation</h3>
+            <ul>
+                <li><strong>Monday-Friday:</strong> 9:00 a.m. to 8:00 p.m.</li>
+                <li><strong>Saturday:</strong> 10:00 a.m. to 6:00 p.m.</li>
+                <li><strong>Sunday:</strong> 11:00 a.m. to 5:00 p.m.</li>
+            </ul>
+        </section>
+
+        <section>
+            <h3>Contact Us & Custom Orders</h3>
+            <p>Have a question or want to request a specific book order? Fill out the form below.</p>
+
+            <form id="contact-form">
+                <p>
+                    <label>Name:</label><br>
+                    <input type="text" required>
+                </p>
+                <p>
+                    <label>Email:</label><br>
+                    <input type="email" required>
+                </p>
+                <p>
+                    <label>Feedback / Order Details:</label><br>
+                    <textarea rows="4" cols="50"></textarea>
+                </p>
+                <p>
+                    <input type="checkbox" id="co">
+                    <label for="co">This is a custom order request</label>
+                </p>
+                <p>
+                    <button type="submit" id="contact-submit-btn">Submit</button>
+                    <button type="reset">Clear Form</button>
+                </p>
+            </form>
+        </section>
+    </main>
+
+    <footer>
+        <section>
+            <h4>Stay Connected</h4>
+            <p>Subscribe to our newsletter for updates:</p>
+            <form class="subscribe-form">
+                <label>Email:</label>
+                <input type="email" placeholder="Enter your email" required>
+                <button type="submit" class="subscribe-btn">Subscribe</button>
+            </form>
+        </section>
+        <section>
+            <p>Follow us on: Facebook | Instagram | Twitter</p>
+        </section>
+        <nav>
+            <a href="index.html">Home</a> | <a href="gallery.html">Gallery</a> | <a href="about.html">About Us</a> | <a href="community.html">Community</a>
+        </nav>
+        <p>&copy; 2024 Book Haven Bookstore</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

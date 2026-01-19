@@ -1,0 +1,213 @@
+/* Client: Book Haven Bookstore
+   Color Palette: 2 (Midnight Manuscript #2E2E4E, Regal Quill #5C2E5C, Literature Blue #3F5461, Book Worm #3E5641, Romantic Red #742C36)
+   Font Color: 2 (Bookish Black #131C26)
+   Typography: Option 1 (Headers: Times New Roman, Body: Calibri)
+*/
+
+body {
+    font-family: 'Calibri', sans-serif;
+    color: #131C26;
+    background-color: #fdfdfd;
+    line-height: 1.6;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header Styling */
+header {
+    background-color: #2E2E4E;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    font-family: 'Times New Roman', serif;
+    margin: 10px 0;
+    color: white;
+}
+
+/* Navigation Bar */
+nav ul {
+    list-style-type: none;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    display: inline;
+    margin: 0 15px;
+}
+
+nav a {
+    color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 1.1em;
+}
+
+nav a:hover {
+    color: #742C36;
+    text-decoration: underline;
+}
+
+/* Main Content Styling */
+main {
+    padding: 20px;
+    max-width: 900px;
+    margin: 0 auto;
+    min-height: 400px; /* Ensures footer stays down on empty pages */
+}
+
+section {
+    margin-bottom: 30px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+h2, h3, h4 {
+    font-family: 'Times New Roman', serif;
+    color: #2E2E4E;
+    border-bottom: 2px solid #5C2E5C;
+    padding-bottom: 5px;
+}
+
+/* Gallery Table Styling */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 20px;
+}
+
+td {
+    border: 1px solid #3F5461;
+    padding: 15px;
+    background-color: #fff;
+    vertical-align: top;
+    text-align: center;
+}
+
+/* Buttons */
+button {
+    background-color: #3E5641;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+    font-family: 'Calibri', sans-serif;
+    margin-top: 10px;
+}
+
+button:hover {
+    background-color: #2E2E4E;
+}
+
+button[type="reset"] {
+    background-color: #742C36;
+}
+
+/* Form Styling */
+form {
+    background-color: #f2f2f2;
+    padding: 20px;
+    border-radius: 5px;
+    border: 1px solid #3F5461;
+}
+
+input[type="text"],
+input[type="email"],
+textarea {
+    width: 100%;
+    padding: 8px;
+    margin: 5px 0 15px 0;
+    display: inline-block;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    box-sizing: border-box;
+}
+
+/* Footer Styling */
+footer {
+    background-color: #2E2E4E;
+    color: #ffffff;
+    padding: 20px;
+    text-align: center;
+    margin-top: 40px;
+}
+
+footer nav a {
+    color: #ddd;
+    font-size: 0.9em;
+}
+
+footer section {
+    border: none;
+    margin-bottom: 10px;
+    padding: 0;
+}
+
+footer p {
+    color: white;
+}
+
+/* Cart Modal Styling */
+#cart-modal {
+    display: none; 
+    position: fixed; 
+    top: 0; 
+    left: 0; 
+    width: 100%; 
+    height: 100%; 
+    background: rgba(0,0,0,0.5); 
+    z-index: 1000;
+}
+
+.modal-content {
+    background: white; 
+    margin: 10% auto; 
+    padding: 20px; 
+    width: 50%; 
+    border-radius: 8px; 
+    position: relative;
+}
+
+#close-cart-btn {
+    position: absolute; 
+    top: 10px; 
+    right: 10px; 
+    background: transparent; 
+    color: #333; 
+    font-weight: bold;
+}
+
+#modal-clear-btn {
+    background-color: #742C36;
+}
+
+/* Responsive Design for Mobile */
+@media (max-width: 600px) {
+    /* Stack navigation links */
+    nav ul li {
+        display: block;
+        margin: 10px 0;
+    }
+    
+    /* Change table to block for mobile scrolling or stacking */
+    table, tbody, tr, td {
+        display: block;
+        width: 100%;
+    }
+    
+    td {
+        margin-bottom: 20px;
+        box-sizing: border-box; /* Fix padding width issues */
+    }
+    
+    /* Adjust modal width */
+    .modal-content {
+        width: 80%;
+    }
+}
